@@ -29,6 +29,7 @@ Coming Soon!
 
 - **GitHub:** https://github.com/mubarak360
 - **LinkedIn:** https://linkedin.com/in/mubarak-hussain-
+- **Portfolio Website:**  https://mubarak360.github.io/portfolio/
 
 ---
 
