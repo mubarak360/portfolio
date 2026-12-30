@@ -1,128 +1,319 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Mubarak Hussain | Portfolio</title>
-<meta name="description" content="Portfolio of Mubarak Hussain: skills, projects, education and contact details.">
-<link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Mubarak Hussain | Portfolio</title>
+
+  <meta name="description" content="Portfolio of Mubarak Hussain: skills, projects, education, certifications and contact details.">
+
+  <meta name="theme-color" content="#ffffff">
+
+  <!-- Prevent browser from restoring previous scroll position -->
+  <script>
+    if ('scrollRestoration' in history) {
+      history.scrollRestoration = 'manual';
+    }
+
+    window.addEventListener('pageshow', () => {
+      window.scrollTo({
+        top: 0,
+        left: 0,
+        behavior: 'instant'
+      });
+    });
+  </script>
+
+  <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-<div id="progress"></div>
 
-<nav>
-  <div class="wrap">
-    <strong>Mubarak Hussain</strong>
-    <ul>
-      <li><a href="#about">About</a></li>
-      <li><a href="#skills">Skills</a></li>
-      <li><a href="#projects">Projects</a></li>
-      <li><a href="#education">Education</a></li>
-      <li><a href="#contact">Contact</a></li>
-    </ul>
-    <button id="theme" type="button">Dark mode</button>
-  </div>
-</nav>
+  <div id="progress"></div>
 
-<header class="wrap hero">
-  <div>
-  <h1>Hi, I'm Mubarak Hussain</h1>
-  <p class="muted"><span id="typed">Aspiring Software Developer</span></p>
-  <p class="muted">Jamshedpur, India</p>
-  <div class="buttons">
-    <a class="btn primary" href="resume.pdf" target="_blank" rel="noopener">View Resume</a>
-    <a class="btn" href="https://github.com/mubarak360" target="_blank" rel="noopener">GitHub</a>
-    <a class="btn" href="https://linkedin.com/in/mubarak-hussain-" target="_blank" rel="noopener">LinkedIn</a>
-  </div>
-  </div>
-  <div class="code" aria-hidden="true">
-    <div class="dots"><i></i><i></i><i></i></div>
-<pre><b>const</b> developer = {
+  <!-- Navigation -->
+  <nav>
+    <div class="wrap">
+      <strong>Mubarak Hussain</strong>
+
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <button id="theme" type="button">Dark mode</button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="wrap hero">
+
+    <div>
+      <h1>Hi, I'm Mubarak Hussain</h1>
+
+      <p class="muted">
+        <span id="typed">Aspiring Software Developer</span>
+      </p>
+
+      <p class="muted">Jamshedpur, India</p>
+
+      <div class="buttons">
+        <a class="btn primary" href="resume.pdf" target="_blank" rel="noopener">
+          View Resume
+        </a>
+
+        <a class="btn" href="https://github.com/mubarak360" target="_blank" rel="noopener">
+          GitHub
+        </a>
+
+        <a class="btn" href="https://linkedin.com/in/mubarak-hussain-" target="_blank" rel="noopener">
+          LinkedIn
+        </a>
+      </div>
+    </div>
+
+    <div class="code" aria-hidden="true">
+      <div class="dots">
+        <i></i>
+        <i></i>
+        <i></i>
+      </div>
+
+      <pre><b>const</b> developer = {
   name: "Mubarak Hussain",
   stack: ["Core Java", "JavaScript", "React", "Spring", "Node.js", "HTML", "CSS"],
   learning: "AI and Machine Learning",
   openToWork: <b>true</b>
 };</pre>
-  </div>
-</header>
-
-<main>
-  <section id="about">
-    <div class="wrap">
-      <h2>About Me</h2>
-      <p>I am a B.Tech graduate from R.V.S College of Engineering and Technology. I enjoy building web applications and solving programming problems. I am looking for an entry-level role where I can contribute and keep learning.</p>
     </div>
-  </section>
 
-  <section id="skills">
-    <div class="wrap">
-      <h2>Skills</h2>
-      <div class="grid">
-        <div class="card"><h3>Languages</h3><p>Core Java, JavaScript, Python(Beginner)</p></div>
-        <div class="card"><h3>Web</h3><p>HTML, CSS, React, Node.js</p></div>
-        <div class="card"><h3>Databases and Tools</h3><p>MySQL, MongoDB, Git</p></div>
+  </header>
+
+  <main>
+
+    <!-- About Section -->
+    <section id="about">
+      <div class="wrap">
+
+        <h2>About Me</h2>
+
+        <p>
+          I am a B.Tech graduate from R.V.S College of Engineering and Technology.
+          I enjoy building web applications and solving programming problems.
+          I am looking for an entry-level role where I can contribute and keep learning.
+        </p>
+
       </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+      <div class="wrap">
+
+        <h2>Skills</h2>
+
+        <div class="grid">
+
+          <div class="card">
+            <h3>Languages</h3>
+            <p>Core Java, JavaScript, Python (Beginner)</p>
+          </div>
+
+          <div class="card">
+            <h3>Web Development</h3>
+            <p>HTML, CSS, React, Node.js</p>
+          </div>
+
+          <div class="card">
+            <h3>Databases and Tools</h3>
+            <p>MySQL, MongoDB, Git</p>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+      <div class="wrap">
+
+        <h2>Projects</h2>
+
+        <div class="grid">
+
+          <article class="card">
+            <h3>AI Change Impact Planner</h3>
+
+            <p>
+              An AI-powered tool that analyses code changes,
+              identifies affected components, and recommends
+              relevant regression tests.
+            </p>
+
+            <p class="tech">
+              Java, Python, Spring Boot, AI/ML
+            </p>
+          </article>
+
+          <article class="card">
+            <h3>Tic Tac Toe</h3>
+
+            <p>
+              A classic two-player game where players take turns
+              marking the spaces in a 3x3 grid.
+            </p>
+
+            <p class="tech">JavaScript, HTML, CSS</p>
+
+            <a href="https://mubarak360.github.io/tic-tac-toe/"
+               target="_blank" rel="noopener">
+              Live demo
+            </a>
+
+            &nbsp;|&nbsp;
+
+            <a href="https://github.com/mubarak360/tic-tac-toe"
+               target="_blank" rel="noopener">
+              Source code
+            </a>
+          </article>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education">
+      <div class="wrap">
+
+        <h2>Education</h2>
+
+        <div class="timeline">
+
+          <div class="item">
+            <h3>B.Tech in Computer Science & Engineering</h3>
+
+            <p class="muted">
+              R.V.S College of Engineering and Technology
+              | 2022 – 2026 | CGPA: 7.02
+            </p>
+          </div>
+
+          <div class="item">
+            <h3>Class XII</h3>
+
+            <p class="muted">
+              Andhra Association English School
+              | 2022 | 82%
+            </p>
+          </div>
+
+        </div>
+
+        <!-- Certifications and Achievements -->
+        <div class="credentials">
+
+          <div class="credential-group">
+
+            <h2>Certifications</h2>
+
+            <div class="credential-grid">
+
+              <article class="card credential-card">
+
+                <div class="credential-icon">01</div>
+
+                <div>
+                  <h3>Full Stack Development</h3>
+
+                  <p class="muted">
+                    Kodnest Technologies
+                  </p>
+
+                  <span class="credential-year">2026</span>
+                </div>
+
+              </article>
+
+              <article class="card credential-card">
+
+                <div class="credential-icon">02</div>
+
+                <div>
+                  <h3>Web Development</h3>
+
+                  <p class="muted">
+                    Infotact Solutions
+                  </p>
+
+                  <span class="credential-year">2025</span>
+                </div>
+
+              </article>
+
+            </div>
+
+          </div>
+
+          <div class="credential-group">
+
+            <h2>Achievements</h2>
+
+            <article class="card achievement-card">
+
+              <div class="achievement-marker">✓</div>
+
+              <div>
+                <h3>Independent Project Development</h3>
+
+                <p class="muted">
+                  Built and deployed a browser-based Tic Tac Toe
+                  game using HTML, CSS and JavaScript.
+                </p>
+              </div>
+
+            </article>
+
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+      <div class="wrap">
+
+        <h2>Contact</h2>
+
+        <p>
+          I am open to job opportunities. You can reach me at
+          <a href="mailto:mubarakhussain.dev@gmail.com">
+            mubarakhussain.dev@gmail.com
+          </a>.
+        </p>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="wrap muted">
+      © 2026 Mubarak Hussain
     </div>
-  </section>
+  </footer>
 
-  <section id="projects">
-    <div class="wrap">
-      <h2>Projects</h2>
-      <div class="grid">
-        <!-- Copy a card to add a project. Keep only projects you have built. -->
-        <article class="card">
-          <h3>AI Change Impact Planner</h3>
-          <p>An AI-powered tool that analyses code changes, identifies affected components, and recommends relevant regression tests.</p>
-          <p class="tech">Java, Python, Spring Boot, AI/ML</p>
-          <!-- <a href="#" target="_blank" rel="noopener">Live demo</a> &nbsp;|&nbsp;
-          <a href="#" target="_blank" rel="noopener">Source code</a> -->
-        </article>
-        <article class="card">
-          <h3>Tic Tac Toe</h3>
-          <p>A classic two-player game where players take turns marking the spaces in a 3x3 grid.</p>
-          <p class="tech">JavaScript, HTML, CSS</p>
-          <a href="https://mubarak360.github.io/tic-tac-toe/" target="_blank" rel="noopener">Live demo</a> &nbsp;|&nbsp;
-          <a href="https://github.com/mubarak360/tic-tac-toe" target="_blank" rel="noopener">Source code</a>
-        </article>
-      </div>
-    </div>
-  </section>
+  <script src="script.js"></script>
 
-  <section id="education">
-    <div class="wrap">
-      <h2>Education</h2>
-      <div class="timeline">
-      <div class="item">
-        <h3>B.Tech in Computer Science & Engineering</h3>
-        <p class="muted">R.V.S College of Engineering and Technology | 2022 – 2026 | CGPA: 7.02</p>
-      </div>
-      <div class="item">
-        <h3>Class XII</h3>
-        <p class="muted">Andhra Association English School, ISE | 2022 | 82%</p>
-      </div>
-      </div>
-      <h2>Certifications and Achievements</h2>
-      <ul class="list">
-        <li>Full Stack Development, Kodnest Technologies, 2026 </li>
-        <li>Web Developement, Infotact Solutions, 2025 </li>
-        <li>[Achievement, hackathon or coding profile]</li>
-      </ul>
-    </div>
-  </section>
-
-  <section id="contact">
-    <div class="wrap">
-      <h2>Contact</h2>
-      <p>I am open to job opportunities. You can reach me at
-        <a href="mailto:mubarakhussain.dev@gmail.com">mubarakhussain.dev@gmail.com</a>.</p>
-    </div>
-  </section>
-</main>
-
-<footer>
-  <div class="wrap muted">© 2026 Mubarak Hussain</div>
-</footer>
-
-<script src="script.js"></script>
 </body>
 </html>
